@@ -8,7 +8,7 @@ permalink:        pretty
 # Setup
 title:            Shehan Edirimannage
 tagline:          'Reading PhD @ RMIT University'
-description:      'A brazen two-column <a href="http://jekyllrb.com" target="_blank">Jekyll</a> theme that pairs a prominent sidebar with uncomplicated content. Made by <a href="https://twitter.com/mdo" target="_blank">@mdo</a>.'
+description:      'I am a Ph.D. student in Computer Science at the RMIT University, Melbourne, conducting research in SPINE Research Group supervised by Prof. Ibrahim Khalil and Prof. Xun Yi. My research primarily focuses on Federated Learning Optimization propblems.'
 url:              http://shehand.github.io
 baseurl:          /
 
