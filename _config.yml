@@ -23,3 +23,6 @@ version:          2.1.0
 
 github:
   repo:           https://github.com/shehand
+
+scholar:
+  url:            https://scholar.google.com/citations?user=k8QydFgAAAAJ&hl=en
