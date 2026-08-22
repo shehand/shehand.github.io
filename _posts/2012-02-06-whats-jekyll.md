@@ -5,6 +5,14 @@ title: Publications
 
 ### 2026
 
+### Differentially Private Model Recombination as a Service for Trustable and Federated Learning in Next-Generation Networks with Non-IID Data
+Charitha Elvitigala, Ibrahim Khalil, <b>Shehan Edirimannage</b>, Mohammed Atiquzzaman, Wathsara Daluwatta
+IEEE Transactions on Network and Service Management
+
+### HQSU: Hybrid Quantum Selective Unlearning for Backdoor Mitigation in Federated Learning
+Asitha Kusal Indrajith Kottahachchi Kankanamge Don, Ibrahim Khalil, <b>Shehan Edirimannage</b>, Wathsara Daluwatta, Charitha Elvitigala, Jer Shyuan Ng
+2026 International Conference on Quantum Communications, Networking, and Computing (QCNC)
+
 #### SecHeto-FL: A Secure and Resilient Federated Learning Framework for Heterogeneous IoT Networks
 <b>Shehan Edirimannage</b>, Ibrahim Khalil, Xun Yi, Kwok-Yan Lam
 IEEE Transactions on Network Science and Engineering
