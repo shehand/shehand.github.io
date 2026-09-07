@@ -3,6 +3,14 @@ layout: post
 title: Professional Experience
 ---
 
+### Peer Review & Conference Service
+- ACM Transactions on Internet Technology
+- IEEE Internet of Things Journal
+- IEEE Transactions on Mobile Computing
+- IEEE Transactions on Network Science and Engineering
+- IEEE Transactions on Reliability
+- AAAI-26/AAAI-27
+
 ### Research Engineer & Member: C2SI
 - <b>Work carried out:</b>
   - Mainly involved in open source research projects.
