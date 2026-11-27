@@ -5,6 +5,14 @@ title: Publications
 
 ### 2026
 
+#### HFedGCLR: Gradient Conflict-Aware Layer Recombination for Trustworthy Federated Learning in 6G-IoT Healthcare
+Charitha Elvitigala, Ibrahim Khalil, Tharindu Ranathunga, <b>Shehan Edirimannage</b>, Mohammed Atiquzzaman, Wathsara Daluwatta
+IEEE Internet of Things Journal
+
+#### GraNoM: Gradient-Based Noise Masks for Empirical Privacy in Federated Learning
+<b>Shehan Edirimannage</b>, Ibrahim Khalil
+IEEE Internet of Things Journal
+
 #### Differentially Private Model Recombination as a Service for Trustable and Federated Learning in Next-Generation Networks with Non-IID Data
 Charitha Elvitigala, Ibrahim Khalil, <b>Shehan Edirimannage</b>, Mohammed Atiquzzaman, Wathsara Daluwatta
 IEEE Transactions on Network and Service Management
