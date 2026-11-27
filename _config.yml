@@ -26,3 +26,7 @@ github:
 
 scholar:
   url:            https://scholar.google.com/citations?user=k8QydFgAAAAJ&hl=en
+
+kramdown:
+  input: GFM
+  hard_wrap: true
